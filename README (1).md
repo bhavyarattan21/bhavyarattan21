@@ -145,7 +145,5 @@ Have a role, internship or project in mind? Reach me here.
 | Where | Details |
 |---|---|
 | 📧 Email | [bhavyarattan21@gmail.com](mailto:bhavyarattan21@gmail.com) |
-| 📱 Phone | [+91 76784 57008](tel:+917678457008) |
 | 💼 LinkedIn | [in/Bhavya-bca](https://www.linkedin.com/in/Bhavya-bca) |
 | 🌐 Portfolio | [bhavyarattan21.github.io](https://bhavyarattan21.github.io/) |
-| 📍 Location | New Delhi, India |
